@@ -1,6 +1,6 @@
 <div align="center">
 
-# Standardizing Clinical Narrative Reports through Large Language Model Benchmarking
+# Structuring Narrative Stroke CT Reports into Searchable Metadata: A Zero-Shot Benchmark of Five Open-Weight Large Language Models
 
 [Submitted, 2026]
 
